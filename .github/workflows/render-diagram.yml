@@ -26,8 +26,19 @@ jobs:
           curl -fsSL --retry 3 -o /tmp/plantuml.jar https://github.com/plantuml/plantuml/releases/download/v1.2026.10/plantuml-1.2026.10.jar
       - name: Verify and render diagram
         run: |
-          java -jar /tmp/plantuml.jar -stdrpt:2 --check-syntax process.puml
-          java -jar /tmp/plantuml.jar -charset UTF-8 -tsvg -o render process.puml
+          if ! java -jar /tmp/plantuml.jar -charset UTF-8 -tsvg -o render process.puml; then
+            python3 - <<'PY'
+          import re
+          from pathlib import Path
+          s=Path('render/process.svg').read_text(errors='replace')
+          for x in re.findall(r'<text[^>]*>(.*?)</text>',s,re.S):
+              x=re.sub(r'<[^>]+>','',x)
+              if x.strip():
+                  print(x)
+          PY
+            exit 1
+          fi
+          java -jar /tmp/plantuml.jar --check-syntax process.puml
           java -jar /tmp/plantuml.jar -charset UTF-8 -tpng -o render process.puml
       - name: Commit rendered files
         run: |
