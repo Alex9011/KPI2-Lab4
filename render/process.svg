@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+
+
+<svg width="1161pt" height="2329pt"
+ viewBox="0.00 0.00 1161.40 2329.40" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 2304.2)">
+<title>UC05</title>
+<polygon fill="white" stroke="transparent" points="-25.2,25.2 -25.2,-2304.2 1136.2,-2304.2 1136.2,25.2 -25.2,25.2"/>
+<text text-anchor="middle" x="555.5" y="-2260.6" font-family="DejaVu Sans" font-size="18.00">UC&#45;05 &#160;• &#160;Оформлення видачі примірника</text>
+
+<g id="node1" class="node">
+<title>n1</title>
+<ellipse fill="#334155" stroke="#334155" cx="258.5" cy="-2243" rx="8" ry="8"/>
+</g>
+
+<g id="node2" class="node">
+<title>n2</title>
+<path fill="#f0fdf4" stroke="#86a58e" d="M342.5,-2198C342.5,-2198 174.5,-2198 174.5,-2198 168.5,-2198 162.5,-2192 162.5,-2186 162.5,-2186 162.5,-2168 162.5,-2168 162.5,-2162 168.5,-2156 174.5,-2156 174.5,-2156 342.5,-2156 342.5,-2156 348.5,-2156 354.5,-2162 354.5,-2168 354.5,-2168 354.5,-2186 354.5,-2186 354.5,-2192 348.5,-2198 342.5,-2198"/>
+<text text-anchor="middle" x="258.5" y="-2180.2" font-family="DejaVu Sans" font-size="11.00">Бібліотекар</text>
+<text text-anchor="middle" x="258.5" y="-2168.2" font-family="DejaVu Sans" font-size="11.00">Обрати читача та примірник</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>n1&#45;&gt;n2</title>
+<path fill="none" stroke="#64748b" d="M258.5,-2234.66C258.5,-2227.32 258.5,-2215.58 258.5,-2204.69"/>
+<polygon fill="#64748b" stroke="#64748b" points="260.78,-2204.57 258.5,-2198.07 256.23,-2204.57 260.78,-2204.57"/>
+</g>
+
+<g id="node3" class="node">
+<title>n3</title>
+<path fill="#f0fdf4" stroke="#86a58e" d="M299,-2119C299,-2119 218,-2119 218,-2119 212,-2119 206,-2113 206,-2107 206,-2107 206,-2089 206,-2089 206,-2083 212,-2077 218,-2077 218,-2077 299,-2077 299,-2077 305,-2077 311,-2083 311,-2089 311,-2089 311,-2107 311,-2107 311,-2113 305,-2119 299,-2119"/>
+<text text-anchor="middle" x="258.5" y="-2101.2" font-family="DejaVu Sans" font-size="11.00">Бібліотекар</text>
+<text text-anchor="middle" x="258.5" y="-2089.2" font-family="DejaVu Sans" font-size="11.00">Вказати dueAt</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>n2&#45;&gt;n3</title>
+<path fill="none" stroke="#64748b" d="M258.5,-2155.77C258.5,-2146.57 258.5,-2135.57 258.5,-2125.7"/>
+<polygon fill="#64748b" stroke="#64748b" points="260.78,-2125.6 258.5,-2119.1 256.23,-2125.6 260.78,-2125.6"/>
+</g>
+
+<g id="node4" class="node">
+<title>n4</title>
+<polygon fill="#f0fdf4" stroke="#86a58e" stroke-width="1.5" points="331.5,-2034 167.5,-2034 167.5,-2004 331.5,-2004 331.5,-1998 349.5,-2019 331.5,-2040 331.5,-2034"/>
+<text text-anchor="middle" x="258.5" y="-2022.2" font-family="DejaVu Sans" font-size="11.00">Бібліотекар</text>
+<text text-anchor="middle" x="258.5" y="-2010.2" font-family="DejaVu Sans" font-size="11.00">Надіслати запит на видачу</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>n3&#45;&gt;n4</title>
+<path fill="none" stroke="#64748b" d="M258.5,-2076.77C258.5,-2067.57 258.5,-2056.57 258.5,-2046.7"/>
+<polygon fill="#64748b" stroke="#64748b" points="260.78,-2046.6 258.5,-2040.1 256.23,-2046.6 260.78,-2046.6"/>
+</g>
+
+<g id="node5" class="node">
+<title>n5</title>
+<polygon fill="#eff6ff" stroke="#94afc9" stroke-width="1.5" points="349,-1955 186,-1955 186,-1961 168,-1940 186,-1919 186,-1925 349,-1925 349,-1955"/>
+<text text-anchor="middle" x="258.5" y="-1943.2" font-family="DejaVu Sans" font-size="11.00">Бібліотечна система</text>
+<text text-anchor="middle" x="258.5" y="-1931.2" font-family="DejaVu Sans" font-size="11.00">Прийняти запит на видачу</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>n4&#45;&gt;n5</title>
+<path fill="none" stroke="#64748b" d="M258.5,-1997.77C258.5,-1988.57 258.5,-1977.57 258.5,-1967.7"/>
+<polygon fill="#64748b" stroke="#64748b" points="260.78,-1967.6 258.5,-1961.1 256.23,-1967.6 260.78,-1967.6"/>
+</g>
+
+<g id="node6" class="node">
+<title>n6</title>
+<path fill="#eff6ff" stroke="#94afc9" d="M331.5,-1882C331.5,-1882 185.5,-1882 185.5,-1882 179.5,-1882 173.5,-1876 173.5,-1870 173.5,-1870 173.5,-1852 173.5,-1852 173.5,-1846 179.5,-1840 185.5,-1840 185.5,-1840 331.5,-1840 331.5,-1840 337.5,-1840 343.5,-1846 343.5,-1852 343.5,-1852 343.5,-1870 343.5,-1870 343.5,-1876 337.5,-1882 331.5,-1882"/>
+<text text-anchor="middle" x="258.5" y="-1864.2" font-family="DejaVu Sans" font-size="11.00">Бібліотечна система</text>
+<text text-anchor="middle" x="258.5" y="-1852.2" font-family="DejaVu Sans" font-size="11.00">Перевірити сесію та роль</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>n5&#45;&gt;n6</title>
+<path fill="none" stroke="#64748b" d="M258.5,-1918.77C258.5,-1909.57 258.5,-1898.57 258.5,-1888.7"/>
+<polygon fill="#64748b" stroke="#64748b" points="260.78,-1888.6 258.5,-1882.1 256.23,-1888.6 260.78,-1888.6"/>
+</g>
+
+<g id="node7" class="node">
+<title>n7</title>
+<polygon fill="#fff9ed" stroke="#c29b57" points="258.5,-1803 114.5,-1764 258.5,-1725 402.5,-1764 258.5,-1803"/>
+<text text-anchor="middle" x="258.5" y="-1761.5" font-family="DejaVu Sans" font-size="10.00">Є права бібліотекаря?</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>n6&#45;&gt;n7</title>
+<path fill="none" stroke="#64748b" d="M258.5,-1839.85C258.5,-1831.01 258.5,-1820.25 258.5,-1809.68"/>
+<polygon fill="#64748b" stroke="#64748b" points="260.78,-1809.64 258.5,-1803.14 256.23,-1809.64 260.78,-1809.64"/>
+</g>
+
+<g id="node8" class="node">
+<title>n8</title>
+<polygon fill="#eff6ff" stroke="#94afc9" stroke-width="1.5" points="229,-1673 94,-1673 94,-1643 229,-1643 229,-1637 247,-1658 229,-1679 229,-1673"/>
+<text text-anchor="middle" x="170.5" y="-1661.2" font-family="DejaVu Sans" font-size="11.00">Бібліотечна система</text>
+<text text-anchor="middle" x="170.5" y="-1649.2" font-family="DejaVu Sans" font-size="11.00">Надіслати відмову 403</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>n7&#45;&gt;n8</title>
+<path fill="none" stroke="#64748b" d="M232.34,-1732.08C219.43,-1716.83 204.06,-1698.66 191.87,-1684.26"/>
+<polygon fill="#64748b" stroke="#64748b" points="193.47,-1682.63 187.54,-1679.14 190,-1685.57 193.47,-1682.63"/>
+<text text-anchor="middle" x="214" y="-1699.8" font-family="DejaVu Sans" font-size="9.00">ні</text>
+</g>
+
+<g id="node11" class="node">
+<title>n11</title>
+<path fill="#eff6ff" stroke="#94afc9" d="M423,-1679C423,-1679 290,-1679 290,-1679 284,-1679 278,-1673 278,-1667 278,-1667 278,-1649 278,-1649 278,-1643 284,-1637 290,-1637 290,-1637 423,-1637 423,-1637 429,-1637 435,-1643 435,-1649 435,-1649 435,-1667 435,-1667 435,-1673 429,-1679 423,-1679"/>
+<text text-anchor="middle" x="356.5" y="-1661.2" font-family="DejaVu Sans" font-size="11.00">Бібліотечна система</text>
+<text text-anchor="middle" x="356.5" y="-1649.2" font-family="DejaVu Sans" font-size="11.00">Знайти читача Member</text>
+</g>
+
+<g id="edge10" class="edge">
+<title>n7&#45;&gt;n11</title>
+<path fill="none" stroke="#64748b" d="M287.11,-1732.64C301.73,-1717.13 319.29,-1698.49 333.09,-1683.84"/>
+<polygon fill="#64748b" stroke="#64748b" points="334.82,-1685.33 337.62,-1679.04 331.51,-1682.21 334.82,-1685.33"/>
+<text text-anchor="middle" x="327.5" y="-1699.8" font-family="DejaVu Sans" font-size="9.00">так</text>
+</g>
+
+<g id="node9" class="node">
+<title>n9</title>
+<polygon fill="#f0fdf4" stroke="#86a58e" stroke-width="1.5" points="239,-1576 18,-1576 18,-1582 0,-1561 18,-1540 18,-1546 239,-1546 239,-1576"/>
+<text text-anchor="middle" x="119.5" y="-1564.2" font-family="DejaVu Sans" font-size="11.00">Бібліотекар</text>
+<text text-anchor="middle" x="119.5" y="-1552.2" font-family="DejaVu Sans" font-size="11.00">Прийняти повідомлення про відмову</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>n8&#45;&gt;n9</title>
+<path fill="none" stroke="#64748b" d="M159.68,-1636.85C152.04,-1622.62 141.73,-1603.42 133.47,-1588.03"/>
+<polygon fill="#64748b" stroke="#64748b" points="135.38,-1586.77 130.3,-1582.12 131.37,-1588.92 135.38,-1586.77"/>
+</g>
+
+<g id="node10" class="node">
+<title>n10</title>
+<ellipse fill="#334155" stroke="#334155" cx="119.5" cy="-1449" rx="9" ry="9"/>
+<ellipse fill="none" stroke="#334155" cx="119.5" cy="-1449" rx="13" ry="13"/>
+</g>
+
+<g id="edge9" class="edge">
+<title>n9&#45;&gt;n10</title>
+<path fill="none" stroke="#64748b" d="M119.5,-1539.82C119.5,-1519.61 119.5,-1488.72 119.5,-1468.95"/>
+<polygon fill="#64748b" stroke="#64748b" points="121.78,-1468.71 119.5,-1462.21 117.23,-1468.71 121.78,-1468.71"/>
+</g>
+
+<g id="node12" class="node">
+<title>n12</title>
+<polygon fill="#fff9ed" stroke="#c29b57" points="365.5,-1600 261.5,-1561 365.5,-1522 469.5,-1561 365.5,-1600"/>
+<text text-anchor="middle" x="365.5" y="-1558.5" font-family="DejaVu Sans" font-size="10.00">Member існує?</text>
+</g>
+
+<g id="edge11" class="edge">
+<title>n11&#45;&gt;n12</title>
+<path fill="none" stroke="#64748b" d="M358.41,-1636.85C359.27,-1627.74 360.33,-1616.59 361.36,-1605.71"/>
+<polygon fill="#64748b" stroke="#64748b" points="363.65,-1605.68 362,-1598.99 359.12,-1605.25 363.65,-1605.68"/>
+</g>
+
+<g id="node13" class="node">
+<title>n13</title>
+<polygon fill="#eff6ff" stroke="#94afc9" stroke-width="1.5" points="339,-1470 204,-1470 204,-1428 339,-1428 339,-1422 357,-1449 339,-1476 339,-1470"/>
+<text text-anchor="middle" x="280.5" y="-1458.2" font-family="DejaVu Sans" font-size="11.00">Бібліотечна система</text>
+<text text-anchor="middle" x="280.5" y="-1446.2" font-family="DejaVu Sans" font-size="11.00">Надіслати відмову 404</text>
+<text text-anchor="middle" x="280.5" y="-1434.2" font-family="DejaVu Sans" font-size="11.00">Читача не знайдено</text>
+</g>
+
+<g id="edge12" class="edge">
+<title>n12&#45;&gt;n13</title>
+<path fill="none" stroke="#64748b" d="M342.72,-1530.52C331.07,-1515.45 316.88,-1497.08 305,-1481.7"/>
+<polygon fill="#64748b" stroke="#64748b" points="306.5,-1479.93 300.73,-1476.18 302.9,-1482.71 306.5,-1479.93"/>
+<text text-anchor="middle" x="325" y="-1496.8" font-family="DejaVu Sans" font-size="9.00">ні</text>
+</g>
+
+<g id="node16" class="node">
+<title>n16</title>
+<path fill="#eff6ff" stroke="#94afc9" d="M540.5,-1470C540.5,-1470 404.5,-1470 404.5,-1470 398.5,-1470 392.5,-1464 392.5,-1458 392.5,-1458 392.5,-1440 392.5,-1440 392.5,-1434 398.5,-1428 404.5,-1428 404.5,-1428 540.5,-1428 540.5,-1428 546.5,-1428 552.5,-1434 552.5,-1440 552.5,-1440 552.5,-1458 552.5,-1458 552.5,-1464 546.5,-1470 540.5,-1470"/>
+<text text-anchor="middle" x="472.5" y="-1452.2" font-family="DejaVu Sans" font-size="11.00">Бібліотечна система</text>
+<text text-anchor="middle" x="472.5" y="-1440.2" font-family="DejaVu Sans" font-size="11.00">Знайти примірник Copy</text>
+</g>
+
+<g id="edge15" class="edge">
+<title>n12&#45;&gt;n16</title>
+<path fill="none" stroke="#64748b" d="M392.78,-1531.96C409.84,-1514.42 431.62,-1492.03 448.1,-1475.08"/>
+<polygon fill="#64748b" stroke="#64748b" points="450.14,-1476.25 453.04,-1470.01 446.87,-1473.08 450.14,-1476.25"/>
+<text text-anchor="middle" x="437.5" y="-1496.8" font-family="DejaVu Sans" font-size="9.00">так</text>
+</g>
+
+<g id="node14" class="node">
+<title>n14</title>
+<polygon fill="#f0fdf4" stroke="#86a58e" stroke-width="1.5" points="372,-1361 151,-1361 151,-1367 133,-1346 151,-1325 151,-1331 372,-1331 372,-1361"/>
+<text text-anchor="middle" x="252.5" y="-1349.2" font-family="DejaVu Sans" font-size="11.00">Бібліотекар</text>
+<text text-anchor="middle" x="252.5" y="-1337.2" font-family="DejaVu Sans" font-size="11.00">Прийняти повідомлення про відмову</text>
+</g>
+
+<g id="edge13" class="edge">
+<title>n13&#45;&gt;n14</title>
+<path fill="none" stroke="#64748b" d="M273.29,-1421.99C269.19,-1407.19 264.06,-1388.69 259.92,-1373.76"/>
+<polygon fill="#64748b" stroke="#64748b" points="262.02,-1372.84 258.1,-1367.18 257.64,-1374.06 262.02,-1372.84"/>
+</g>
+
+<g id="node15" class="node">
+<title>n15</title>
+<ellipse fill="#334155" stroke="#334155" cx="252.5" cy="-1234" rx="9" ry="9"/>
+<ellipse fill="none" stroke="#334155" cx="252.5" cy="-1234" rx="13" ry="13"/>
+</g>
+
+<g id="edge14" class="edge">
+<title>n14&#45;&gt;n15</title>
+<path fill="none" stroke="#64748b" d="M252.5,-1324.82C252.5,-1304.61 252.5,-1273.72 252.5,-1253.95"/>
+<polygon fill="#64748b" stroke="#64748b" points="254.78,-1253.71 252.5,-1247.21 250.23,-1253.71 254.78,-1253.71"/>
+</g>
+
+<g id="node17" class="node">
+<title>n17</title>
+<polygon fill="#fff9ed" stroke="#c29b57" points="482.5,-1385 394.5,-1346 482.5,-1307 570.5,-1346 482.5,-1385"/>
+<text text-anchor="middle" x="482.5" y="-1343.5" font-family="DejaVu Sans" font-size="10.00">Copy існує?</text>
+</g>
+
+<g id="edge16" class="edge">
+<title>n16&#45;&gt;n17</title>
+<path fill="none" stroke="#64748b" d="M474.52,-1427.56C475.58,-1416.86 476.92,-1403.33 478.2,-1390.43"/>
+<polygon fill="#64748b" stroke="#64748b" points="480.48,-1390.45 478.86,-1383.75 475.96,-1390 480.48,-1390.45"/>
+</g>
+
+<g id="node18" class="node">
+<title>n18</title>
+<polygon fill="#eff6ff" stroke="#94afc9" stroke-width="1.5" points="470,-1255 327,-1255 327,-1213 470,-1213 470,-1207 488,-1234 470,-1261 470,-1255"/>
+<text text-anchor="middle" x="407.5" y="-1243.2" font-family="DejaVu Sans" font-size="11.00">Бібліотечна система</text>
+<text text-anchor="middle" x="407.5" y="-1231.2" font-family="DejaVu Sans" font-size="11.00">Надіслати відмову 404</text>
+<text text-anchor="middle" x="407.5" y="-1219.2" font-family="DejaVu Sans" font-size="11.00">Примірник не знайдено</text>
+</g>
+
+<g id="edge17" class="edge">
+<title>n17&#45;&gt;n18</title>
+<path fill="none" stroke="#64748b" d="M462.6,-1315.81C452.32,-1300.73 439.75,-1282.31 429.22,-1266.86"/>
+<polygon fill="#64748b" stroke="#64748b" points="430.98,-1265.4 425.44,-1261.31 427.22,-1267.97 430.98,-1265.4"/>
+<text text-anchor="middle" x="448" y="-1281.8" font-family="DejaVu Sans" font-size="9.00">ні</text>
+</g>
+
+<g id="node21" class="node">
+<title>n21</title>
+<path fill="#eff6ff" stroke="#94afc9" d="M788.5,-1255C788.5,-1255 530.5,-1255 530.5,-1255 524.5,-1255 518.5,-1249 518.5,-1243 518.5,-1243 518.5,-1225 518.5,-1225 518.5,-1219 524.5,-1213 530.5,-1213 530.5,-1213 788.5,-1213 788.5,-1213 794.5,-1213 800.5,-1219 800.5,-1225 800.5,-1225 800.5,-1243 800.5,-1243 800.5,-1249 794.5,-1255 788.5,-1255"/>
+<text text-anchor="middle" x="659.5" y="-1237.2" font-family="DejaVu Sans" font-size="11.00">Бібліотечна система</text>
+<text text-anchor="middle" x="659.5" y="-1225.2" font-family="DejaVu Sans" font-size="11.00">Визначити borrowedAt за UTC&#45;часом сервера</text>
+</g>
+
+<g id="edge20" class="edge">
+<title>n17&#45;&gt;n21</title>
+<path fill="none" stroke="#64748b" d="M518.32,-1322.74C548.37,-1304.06 591.16,-1277.47 621.74,-1258.46"/>
+<polygon fill="#64748b" stroke="#64748b" points="622.99,-1260.37 627.31,-1255.01 620.58,-1256.51 622.99,-1260.37"/>
+<text text-anchor="middle" x="595.5" y="-1281.8" font-family="DejaVu Sans" font-size="9.00">так</text>
+</g>
+
+<g id="node19" class="node">
+<title>n19</title>
+<polygon fill="#f0fdf4" stroke="#86a58e" stroke-width="1.5" points="510,-1146 289,-1146 289,-1152 271,-1131 289,-1110 289,-1116 510,-1116 510,-1146"/>
+<text text-anchor="middle" x="390.5" y="-1134.2" font-family="DejaVu Sans" font-size="11.00">Бібліотекар</text>
+<text text-anchor="middle" x="390.5" y="-1122.2" font-family="DejaVu Sans" font-size="11.00">Прийняти повідомлення про відмову</text>
+</g>
+
+<g id="edge18" class="edge">
+<title>n18&#45;&gt;n19</title>
+<path fill="none" stroke="#64748b" d="M403.12,-1206.99C400.63,-1192.19 397.52,-1173.69 395,-1158.76"/>
+<polygon fill="#64748b" stroke="#64748b" points="397.22,-1158.22 393.9,-1152.18 392.73,-1158.97 397.22,-1158.22"/>
+</g>
+
+<g id="node20" class="node">
+<title>n20</title>
+<ellipse fill="#334155" stroke="#334155" cx="390.5" cy="-1019" rx="9" ry="9"/>
+<ellipse fill="none" stroke="#334155" cx="390.5" cy="-1019" rx="13" ry="13"/>
+</g>
+
+<g id="edge19" class="edge">
+<title>n19&#45;&gt;n20</title>
+<path fill="none" stroke="#64748b" d="M390.5,-1109.82C390.5,-1089.61 390.5,-1058.72 390.5,-1038.95"/>
+<polygon fill="#64748b" stroke="#64748b" points="392.78,-1038.71 390.5,-1032.21 388.23,-1038.71 392.78,-1038.71"/>
+</g>
+
+<g id="node22" class="node">
+<title>n22</title>
+<polygon fill="#fff9ed" stroke="#c29b57" points="665.5,-1170 532.5,-1131 665.5,-1092 798.5,-1131 665.5,-1170"/>
+<text text-anchor="middle" x="665.5" y="-1128.5" font-family="DejaVu Sans" font-size="10.00">dueAt &gt; borrowedAt?</text>
+</g>
+
+<g id="edge21" class="edge">
+<title>n21&#45;&gt;n22</title>
+<path fill="none" stroke="#64748b" d="M660.71,-1212.56C661.34,-1202.06 662.12,-1188.82 662.88,-1176.14"/>
+<polygon fill="#64748b" stroke="#64748b" points="665.15,-1176.19 663.27,-1169.57 660.61,-1175.92 665.15,-1176.19"/>
+</g>
+
+<g id="node23" class="node">
+<title>n23</title>
+<polygon fill="#eff6ff" stroke="#94afc9" stroke-width="1.5" points="624,-1040 489,-1040 489,-998 624,-998 624,-992 642,-1019 624,-1046 624,-1040"/>
+<text text-anchor="middle" x="565.5" y="-1028.2" font-family="DejaVu Sans" font-size="11.00">Бібліотечна система</text>
+<text text-anchor="middle" x="565.5" y="-1016.2" font-family="DejaVu Sans" font-size="11.00">Надіслати відмову 422</text>
+<text text-anchor="middle" x="565.5" y="-1004.2" font-family="DejaVu Sans" font-size="11.00">Недопустимий строк</text>
+</g>
+
+<g id="edge22" class="edge">
+<title>n22&#45;&gt;n23</title>
+<path fill="none" stroke="#64748b" d="M638.17,-1099.94C624.46,-1084.85 607.85,-1066.59 593.98,-1051.33"/>
+<polygon fill="#64748b" stroke="#64748b" points="595.44,-1049.56 589.39,-1046.28 592.08,-1052.62 595.44,-1049.56"/>
+<text text-anchor="middle" x="618" y="-1066.8" font-family="DejaVu Sans" font-size="9.00">ні</text>
+</g>
+
+<g id="node26" class="node">
+<title>n26</title>
+<path fill="#fff7ed" stroke="#d9a875" d="M800.5,-1040C800.5,-1040 690.5,-1040 690.5,-1040 684.5,-1040 678.5,-1034 678.5,-1028 678.5,-1028 678.5,-1010 678.5,-1010 678.5,-1004 684.5,-998 690.5,-998 690.5,-998 800.5,-998 800.5,-998 806.5,-998 812.5,-1004 812.5,-1010 812.5,-1010 812.5,-1028 812.5,-1028 812.5,-1034 806.5,-1040 800.5,-1040"/>
+<text text-anchor="middle" x="745.5" y="-1022.2" font-family="DejaVu Sans" font-size="11.00">База даних</text>
+<text text-anchor="middle" x="745.5" y="-1010.2" font-family="DejaVu Sans" font-size="11.00">Почати транзакцію</text>
+</g>
+
+<g id="edge25" class="edge">
+<title>n22&#45;&gt;n26</title>
+<path fill="none" stroke="#64748b" d="M688.42,-1098.48C700.6,-1081.74 715.37,-1061.43 726.83,-1045.67"/>
+<polygon fill="#64748b" stroke="#64748b" points="728.91,-1046.68 730.89,-1040.08 725.23,-1044 728.91,-1046.68"/>
+<text text-anchor="middle" x="721.5" y="-1066.8" font-family="DejaVu Sans" font-size="9.00">так</text>
+</g>
+
+<g id="node24" class="node">
+<title>n24</title>
+<polygon fill="#f0fdf4" stroke="#86a58e" stroke-width="1.5" points="649,-949 428,-949 428,-955 410,-934 428,-913 428,-919 649,-919 649,-949"/>
+<text text-anchor="middle" x="529.5" y="-937.2" font-family="DejaVu Sans" font-size="11.00">Бібліотекар</text>
+<text text-anchor="middle" x="529.5" y="-925.2" font-family="DejaVu Sans" font-size="11.00">Прийняти повідомлення про відмову</text>
+</g>
+
+<g id="edge23" class="edge">
+<title>n23&#45;&gt;n24</title>
+<path fill="none" stroke="#64748b" d="M554.11,-991.74C549.88,-982 545.1,-970.96 540.87,-961.22"/>
+<polygon fill="#64748b" stroke="#64748b" points="542.87,-960.1 538.19,-955.04 538.69,-961.91 542.87,-960.1"/>
+</g>
+
+<g id="node25" class="node">
+<title>n25</title>
+<ellipse fill="#334155" stroke="#334155" cx="529.5" cy="-849" rx="9" ry="9"/>
+<ellipse fill="none" stroke="#334155" cx="529.5" cy="-849" rx="13" ry="13"/>
+</g>
+
+<g id="edge24" class="edge">
+<title>n24&#45;&gt;n25</title>
+<path fill="none" stroke="#64748b" d="M529.5,-912.91C529.5,-899.63 529.5,-882.33 529.5,-869.23"/>
+<polygon fill="#64748b" stroke="#64748b" points="531.78,-868.94 529.5,-862.44 527.23,-868.94 531.78,-868.94"/>
+</g>
+
+<g id="node27" class="node">
+<title>n27</title>
+<path fill="#fff7ed" stroke="#d9a875" d="M824,-955C824,-955 683,-955 683,-955 677,-955 671,-949 671,-943 671,-943 671,-925 671,-925 671,-919 677,-913 683,-913 683,-913 824,-913 824,-913 830,-913 836,-919 836,-925 836,-925 836,-943 836,-943 836,-949 830,-955 824,-955"/>
+<text text-anchor="middle" x="753.5" y="-937.2" font-family="DejaVu Sans" font-size="11.00">База даних</text>
+<text text-anchor="middle" x="753.5" y="-925.2" font-family="DejaVu Sans" font-size="11.00">Заблокувати рядок Copy</text>
+</g>
+
+<g id="edge26" class="edge">
+<title>n26&#45;&gt;n27</title>
+<path fill="none" stroke="#64748b" d="M747.44,-997.91C748.48,-987.08 749.78,-973.57 750.91,-961.85"/>
+<polygon fill="#64748b" stroke="#64748b" points="753.19,-961.88 751.55,-955.19 748.67,-961.45 753.19,-961.88"/>
+</g>
+
+<g id="node28" class="node">
+<title>n28</title>
+<path fill="#fff7ed" stroke="#d9a875" d="M857.5,-876C857.5,-876 649.5,-876 649.5,-876 643.5,-876 637.5,-870 637.5,-864 637.5,-864 637.5,-834 637.5,-834 637.5,-828 643.5,-822 649.5,-822 649.5,-822 857.5,-822 857.5,-822 863.5,-822 869.5,-828 869.5,-834 869.5,-834 869.5,-864 869.5,-864 869.5,-870 863.5,-876 857.5,-876"/>
+<text text-anchor="middle" x="753.5" y="-858.2" font-family="DejaVu Sans" font-size="11.00">База даних</text>
+<text text-anchor="middle" x="753.5" y="-846.2" font-family="DejaVu Sans" font-size="11.00">Повторно перевірити відкриту Loan</text>
+<text text-anchor="middle" x="753.5" y="-834.2" font-family="DejaVu Sans" font-size="11.00">returned_at = NULL</text>
+</g>
+
+<g id="edge27" class="edge">
+<title>n27&#45;&gt;n28</title>
+<path fill="none" stroke="#64748b" d="M753.5,-912.91C753.5,-903.86 753.5,-892.93 753.5,-882.75"/>
+<polygon fill="#64748b" stroke="#64748b" points="755.78,-882.69 753.5,-876.19 751.23,-882.69 755.78,-882.69"/>
+</g>
+
+<g id="node29" class="node">
+<title>n29</title>
+<polygon fill="#fff9ed" stroke="#c29b57" points="753.5,-785 616.5,-746 753.5,-707 890.5,-746 753.5,-785"/>
+<text text-anchor="middle" x="753.5" y="-743.5" font-family="DejaVu Sans" font-size="10.00">Відкрита Loan існує?</text>
+</g>
+
+<g id="edge28" class="edge">
+<title>n28&#45;&gt;n29</title>
+<path fill="none" stroke="#64748b" d="M753.5,-821.99C753.5,-812.78 753.5,-802.15 753.5,-791.83"/>
+<polygon fill="#64748b" stroke="#64748b" points="755.78,-791.61 753.5,-785.11 751.23,-791.61 755.78,-791.61"/>
+</g>
+
+<g id="node30" class="node">
+<title>n30</title>
+<path fill="#fff7ed" stroke="#d9a875" d="M724,-655C724,-655 597,-655 597,-655 591,-655 585,-649 585,-643 585,-643 585,-625 585,-625 585,-619 591,-613 597,-613 597,-613 724,-613 724,-613 730,-613 736,-619 736,-625 736,-625 736,-643 736,-643 736,-649 730,-655 724,-655"/>
+<text text-anchor="middle" x="660.5" y="-637.2" font-family="DejaVu Sans" font-size="11.00">База даних</text>
+<text text-anchor="middle" x="660.5" y="-625.2" font-family="DejaVu Sans" font-size="11.00">Відкотити транзакцію</text>
+</g>
+
+<g id="edge29" class="edge">
+<title>n29&#45;&gt;n30</title>
+<path fill="none" stroke="#64748b" d="M727.59,-714.36C713.2,-697.34 695.52,-676.42 681.92,-660.33"/>
+<polygon fill="#64748b" stroke="#64748b" points="683.41,-658.57 677.47,-655.07 679.93,-661.51 683.41,-658.57"/>
+<text text-anchor="middle" x="712.5" y="-681.8" font-family="DejaVu Sans" font-size="9.00">так</text>
+</g>
+
+<g id="node34" class="node">
+<title>n34</title>
+<path fill="#fff7ed" stroke="#d9a875" d="M928.5,-661C928.5,-661 772.5,-661 772.5,-661 766.5,-661 760.5,-655 760.5,-649 760.5,-649 760.5,-619 760.5,-619 760.5,-613 766.5,-607 772.5,-607 772.5,-607 928.5,-607 928.5,-607 934.5,-607 940.5,-613 940.5,-619 940.5,-619 940.5,-649 940.5,-649 940.5,-655 934.5,-661 928.5,-661"/>
+<text text-anchor="middle" x="850.5" y="-643.2" font-family="DejaVu Sans" font-size="11.00">База даних</text>
+<text text-anchor="middle" x="850.5" y="-631.2" font-family="DejaVu Sans" font-size="11.00">Створити нову Loan з UUID</text>
+<text text-anchor="middle" x="850.5" y="-619.2" font-family="DejaVu Sans" font-size="11.00">та returned_at = NULL</text>
+</g>
+
+<g id="edge33" class="edge">
+<title>n29&#45;&gt;n34</title>
+<path fill="none" stroke="#64748b" d="M780.52,-714.36C793.82,-699.28 809.81,-681.14 823.15,-666.01"/>
+<polygon fill="#64748b" stroke="#64748b" points="824.97,-667.39 827.57,-661.01 821.56,-664.38 824.97,-667.39"/>
+<text text-anchor="middle" x="816" y="-681.8" font-family="DejaVu Sans" font-size="9.00">ні</text>
+</g>
+
+<g id="node31" class="node">
+<title>n31</title>
+<polygon fill="#eff6ff" stroke="#94afc9" stroke-width="1.5" points="708.5,-564 570.5,-564 570.5,-522 708.5,-522 708.5,-516 726.5,-543 708.5,-570 708.5,-564"/>
+<text text-anchor="middle" x="648.5" y="-552.2" font-family="DejaVu Sans" font-size="11.00">Бібліотечна система</text>
+<text text-anchor="middle" x="648.5" y="-540.2" font-family="DejaVu Sans" font-size="11.00">Надіслати відмову 409</text>
+<text text-anchor="middle" x="648.5" y="-528.2" font-family="DejaVu Sans" font-size="11.00">Примірник уже видано</text>
+</g>
+
+<g id="edge30" class="edge">
+<title>n30&#45;&gt;n31</title>
+<path fill="none" stroke="#64748b" d="M657.78,-612.8C656.34,-602.16 654.55,-588.84 652.92,-576.76"/>
+<polygon fill="#64748b" stroke="#64748b" points="655.16,-576.34 652.03,-570.2 650.65,-576.95 655.16,-576.34"/>
+</g>
+
+<g id="node32" class="node">
+<title>n32</title>
+<polygon fill="#f0fdf4" stroke="#86a58e" stroke-width="1.5" points="722,-473 501,-473 501,-479 483,-458 501,-437 501,-443 722,-443 722,-473"/>
+<text text-anchor="middle" x="602.5" y="-461.2" font-family="DejaVu Sans" font-size="11.00">Бібліотекар</text>
+<text text-anchor="middle" x="602.5" y="-449.2" font-family="DejaVu Sans" font-size="11.00">Прийняти повідомлення про відмову</text>
+</g>
+
+<g id="edge31" class="edge">
+<title>n31&#45;&gt;n32</title>
+<path fill="none" stroke="#64748b" d="M633.95,-515.74C628.5,-505.91 622.31,-494.75 616.88,-484.94"/>
+<polygon fill="#64748b" stroke="#64748b" points="618.75,-483.62 613.61,-479.04 614.77,-485.83 618.75,-483.62"/>
+</g>
+
+<g id="node33" class="node">
+<title>n33</title>
+<ellipse fill="#334155" stroke="#334155" cx="602.5" cy="-373" rx="9" ry="9"/>
+<ellipse fill="none" stroke="#334155" cx="602.5" cy="-373" rx="13" ry="13"/>
+</g>
+
+<g id="edge32" class="edge">
+<title>n32&#45;&gt;n33</title>
+<path fill="none" stroke="#64748b" d="M602.5,-436.91C602.5,-423.63 602.5,-406.33 602.5,-393.23"/>
+<polygon fill="#64748b" stroke="#64748b" points="604.78,-392.94 602.5,-386.44 600.23,-392.94 604.78,-392.94"/>
+</g>
+
+<g id="node35" class="node">
+<title>n35</title>
+<path fill="#fff7ed" stroke="#d9a875" d="M922,-564C922,-564 781,-564 781,-564 775,-564 769,-558 769,-552 769,-552 769,-534 769,-534 769,-528 775,-522 781,-522 781,-522 922,-522 922,-522 928,-522 934,-528 934,-534 934,-534 934,-552 934,-552 934,-558 928,-564 922,-564"/>
+<text text-anchor="middle" x="851.5" y="-546.2" font-family="DejaVu Sans" font-size="11.00">База даних</text>
+<text text-anchor="middle" x="851.5" y="-534.2" font-family="DejaVu Sans" font-size="11.00">Зафіксувати транзакцію</text>
+</g>
+
+<g id="edge34" class="edge">
+<title>n34&#45;&gt;n35</title>
+<path fill="none" stroke="#64748b" d="M850.79,-606.78C850.92,-595.48 851.07,-582.29 851.2,-570.92"/>
+<polygon fill="#64748b" stroke="#64748b" points="853.48,-570.63 851.27,-564.11 848.93,-570.58 853.48,-570.63"/>
+</g>
+
+<g id="node36" class="node">
+<title>n36</title>
+<polygon fill="#334155" stroke="#334155" points="960.5,-462.5 744.5,-462.5 744.5,-453.5 960.5,-453.5 960.5,-462.5"/>
+</g>
+
+<g id="edge35" class="edge">
+<title>n35&#45;&gt;n36</title>
+<path fill="none" stroke="#64748b" d="M851.74,-521.91C851.94,-505.38 852.22,-482.61 852.37,-469.49"/>
+<polygon fill="#64748b" stroke="#64748b" points="854.65,-469.23 852.46,-462.7 850.1,-469.17 854.65,-469.23"/>
+</g>
+
+<g id="node37" class="node">
+<title>n37</title>
+<path fill="#eff6ff" stroke="#94afc9" d="M859.5,-400C859.5,-400 695.5,-400 695.5,-400 689.5,-400 683.5,-394 683.5,-388 683.5,-388 683.5,-358 683.5,-358 683.5,-352 689.5,-346 695.5,-346 695.5,-346 859.5,-346 859.5,-346 865.5,-346 871.5,-352 871.5,-358 871.5,-358 871.5,-388 871.5,-388 871.5,-394 865.5,-400 859.5,-400"/>
+<text text-anchor="middle" x="777.5" y="-382.2" font-family="DejaVu Sans" font-size="11.00">Бібліотечна система</text>
+<text text-anchor="middle" x="777.5" y="-370.2" font-family="DejaVu Sans" font-size="11.00">Підготувати підтвердження</text>
+<text text-anchor="middle" x="777.5" y="-358.2" font-family="DejaVu Sans" font-size="11.00">loanId та dueAt</text>
+</g>
+
+<g id="edge36" class="edge">
+<title>n36&#45;&gt;n37</title>
+<path fill="none" stroke="#64748b" d="M849.28,-453.43C841.79,-445.15 822.61,-423.92 805.95,-405.49"/>
+<polygon fill="#64748b" stroke="#64748b" points="807.38,-403.67 801.33,-400.38 804,-406.72 807.38,-403.67"/>
+</g>
+
+<g id="node38" class="node">
+<title>n38</title>
+<path fill="#eff6ff" stroke="#94afc9" d="M1099,-400C1099,-400 906,-400 906,-400 900,-400 894,-394 894,-388 894,-388 894,-358 894,-358 894,-352 900,-346 906,-346 906,-346 1099,-346 1099,-346 1105,-346 1111,-352 1111,-358 1111,-358 1111,-388 1111,-388 1111,-394 1105,-400 1099,-400"/>
+<text text-anchor="middle" x="1002.5" y="-382.2" font-family="DejaVu Sans" font-size="11.00">Бібліотечна система</text>
+<text text-anchor="middle" x="1002.5" y="-370.2" font-family="DejaVu Sans" font-size="11.00">Підготувати стан доступності C1</text>
+<text text-anchor="middle" x="1002.5" y="-358.2" font-family="DejaVu Sans" font-size="11.00">за відкритими Loan</text>
+</g>
+
+<g id="edge37" class="edge">
+<title>n36&#45;&gt;n38</title>
+<path fill="none" stroke="#64748b" d="M858.95,-453.43C874.48,-444.84 915.22,-422.3 949.34,-403.41"/>
+<polygon fill="#64748b" stroke="#64748b" points="950.61,-405.31 955.19,-400.18 948.4,-401.33 950.61,-405.31"/>
+</g>
+
+<g id="node39" class="node">
+<title>n39</title>
+<polygon fill="#334155" stroke="#334155" points="997.5,-309 781.5,-309 781.5,-300 997.5,-300 997.5,-309"/>
+</g>
+
+<g id="edge38" class="edge">
+<title>n37&#45;&gt;n39</title>
+<path fill="none" stroke="#64748b" d="M821.44,-345.91C841.67,-333.9 864.09,-320.59 877.48,-312.64"/>
+<polygon fill="#64748b" stroke="#64748b" points="878.85,-314.47 883.28,-309.19 876.53,-310.56 878.85,-314.47"/>
+</g>
+
+<g id="edge39" class="edge">
+<title>n38&#45;&gt;n39</title>
+<path fill="none" stroke="#64748b" d="M958.16,-345.91C937.76,-333.9 915.13,-320.59 901.63,-312.64"/>
+<polygon fill="#64748b" stroke="#64748b" points="902.53,-310.53 895.78,-309.19 900.22,-314.45 902.53,-310.53"/>
+</g>
+
+<g id="node40" class="node">
+<title>n40</title>
+<polygon fill="#eff6ff" stroke="#94afc9" stroke-width="1.5" points="979.5,-257 781.5,-257 781.5,-227 979.5,-227 979.5,-221 997.5,-242 979.5,-263 979.5,-257"/>
+<text text-anchor="middle" x="889.5" y="-245.2" font-family="DejaVu Sans" font-size="11.00">Бібліотечна система</text>
+<text text-anchor="middle" x="889.5" y="-233.2" font-family="DejaVu Sans" font-size="11.00">Надіслати підтвердження видачі</text>
+</g>
+
+<g id="edge40" class="edge">
+<title>n39&#45;&gt;n40</title>
+<path fill="none" stroke="#64748b" d="M889.5,-299.9C889.5,-293.94 889.5,-281.54 889.5,-269.83"/>
+<polygon fill="#64748b" stroke="#64748b" points="891.78,-269.57 889.5,-263.07 887.23,-269.57 891.78,-269.57"/>
+</g>
+
+<g id="node41" class="node">
+<title>n41</title>
+<polygon fill="#f0fdf4" stroke="#86a58e" stroke-width="1.5" points="976.5,-178 820.5,-178 820.5,-184 802.5,-163 820.5,-142 820.5,-148 976.5,-148 976.5,-178"/>
+<text text-anchor="middle" x="889.5" y="-166.2" font-family="DejaVu Sans" font-size="11.00">Бібліотекар</text>
+<text text-anchor="middle" x="889.5" y="-154.2" font-family="DejaVu Sans" font-size="11.00">Прийняти підтвердження</text>
+</g>
+
+<g id="edge41" class="edge">
+<title>n40&#45;&gt;n41</title>
+<path fill="none" stroke="#64748b" d="M889.5,-220.77C889.5,-211.57 889.5,-200.57 889.5,-190.7"/>
+<polygon fill="#64748b" stroke="#64748b" points="891.78,-190.6 889.5,-184.1 887.23,-190.6 891.78,-190.6"/>
+</g>
+
+<g id="node42" class="node">
+<title>n42</title>
+<path fill="#f0fdf4" stroke="#86a58e" d="M994,-105C994,-105 785,-105 785,-105 779,-105 773,-99 773,-93 773,-93 773,-75 773,-75 773,-69 779,-63 785,-63 785,-63 994,-63 994,-63 1000,-63 1006,-69 1006,-75 1006,-75 1006,-93 1006,-93 1006,-99 1000,-105 994,-105"/>
+<text text-anchor="middle" x="889.5" y="-87.2" font-family="DejaVu Sans" font-size="11.00">Бібліотекар</text>
+<text text-anchor="middle" x="889.5" y="-75.2" font-family="DejaVu Sans" font-size="11.00">Переглянути номер видачі та строк</text>
+</g>
+
+<g id="edge42" class="edge">
+<title>n41&#45;&gt;n42</title>
+<path fill="none" stroke="#64748b" d="M889.5,-141.77C889.5,-132.57 889.5,-121.57 889.5,-111.7"/>
+<polygon fill="#64748b" stroke="#64748b" points="891.78,-111.6 889.5,-105.1 887.23,-111.6 891.78,-111.6"/>
+</g>
+
+<g id="node43" class="node">
+<title>n43</title>
+<ellipse fill="#334155" stroke="#334155" cx="889.5" cy="-13" rx="9" ry="9"/>
+<ellipse fill="none" stroke="#334155" cx="889.5" cy="-13" rx="13" ry="13"/>
+</g>
+
+<g id="edge43" class="edge">
+<title>n42&#45;&gt;n43</title>
+<path fill="none" stroke="#64748b" d="M889.5,-62.67C889.5,-53.29 889.5,-42.23 889.5,-33.02"/>
+<polygon fill="#64748b" stroke="#64748b" points="891.78,-32.9 889.5,-26.4 887.23,-32.9 891.78,-32.9"/>
+</g>
+</g>
+</svg>
