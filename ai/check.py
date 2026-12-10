@@ -32,8 +32,12 @@ receive_actions = [line for line in lines if line.startswith(':Прийняти 
 if len(send_actions) != 8 or len(receive_actions) != 8:
     problems.append('Expected request, six rejections and success with matching send/receive actions')
 
-if '<<sendSignal>>' in source or '<<acceptEvent>>' in source:
-    problems.append('Unsupported standalone signal stereotypes must not be used')
+if any(not line.endswith('; <<sendSignal>>') for line in send_actions):
+    problems.append('Each sending action must use the PlantUML sendSignal stereotype')
+if any(not line.endswith('; <<acceptEvent>>') for line in receive_actions):
+    problems.append('Each receiving action must use the PlantUML acceptEvent stereotype')
+if any(line in ('<<sendSignal>>', '<<acceptEvent>>') for line in lines):
+    problems.append('Signal stereotypes must be on the same line as their actions')
 
 if 'Copy.available' in source:
     problems.append('Copy.available must not be introduced')
@@ -98,6 +102,6 @@ if problems:
 
 print(
     'PASS: one UC-05 activity, 6 decisions, 7 end paths, '
-    '3 swimlanes, 1 fork/join, 8 send/receive action pairs, '
+    '3 swimlanes, 1 fork/join, 8 UML send/receive signal pairs, '
     'valid SVG XML and local links'
 )
