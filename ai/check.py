@@ -27,12 +27,13 @@ if lines.count('fork') != 1 or lines.count('fork again') != 1 or lines.count('en
 if len(set(re.findall(r'(?m)^\|([^|]+)\|$', source))) != 3:
     problems.append('Expected the librarian, library system, and database swimlanes')
 
-if lines.count('<<sendSignal>>') != 8 or lines.count('<<acceptEvent>>') != 8:
-    problems.append('Expected request, six rejections and success to have matched signals')
+send_actions = [line for line in lines if line.startswith(':Надіслати ')]
+receive_actions = [line for line in lines if line.startswith(':Прийняти ')]
+if len(send_actions) != 8 or len(receive_actions) != 8:
+    problems.append('Expected request, six rejections and success with matching send/receive actions')
 
-for i, line in enumerate(lines):
-    if line in ('<<sendSignal>>', '<<acceptEvent>>') and (i == 0 or not lines[i - 1].startswith(':')):
-        problems.append('Signal stereotypes must directly follow an activity')
+if '<<sendSignal>>' in source or '<<acceptEvent>>' in source:
+    problems.append('Unsupported standalone signal stereotypes must not be used')
 
 if 'Copy.available' in source:
     problems.append('Copy.available must not be introduced')
@@ -97,6 +98,6 @@ if problems:
 
 print(
     'PASS: one UC-05 activity, 6 decisions, 7 end paths, '
-    '3 swimlanes, 1 fork/join, 8 signal pairs, '
+    '3 swimlanes, 1 fork/join, 8 send/receive action pairs, '
     'valid SVG XML and local links'
 )
