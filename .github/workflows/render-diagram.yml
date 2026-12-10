@@ -40,6 +40,7 @@ jobs:
           fi
           java -jar /tmp/plantuml.jar --check-syntax process.puml
           java -jar /tmp/plantuml.jar -charset UTF-8 -tpng -o render process.puml
+          python3 ai/check.py
       - name: Commit rendered files
         run: |
           git config user.name "github-actions[bot]"
